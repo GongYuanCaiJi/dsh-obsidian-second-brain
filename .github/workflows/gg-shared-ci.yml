@@ -10,6 +10,7 @@ concurrency:
 permissions:
   contents: read
   pull-requests: read
+  checks: read # ci / ci waits for this repo's own required checks (GG_PROJECT_CHECKS)
 jobs:
   ci:
     uses: GongYuanCaiJi/.github/.github/workflows/ci.yml@main
